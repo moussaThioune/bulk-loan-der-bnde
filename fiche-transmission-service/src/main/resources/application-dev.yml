@@ -1,0 +1,41 @@
+spring:
+  application:
+    name: ${FICHE_TRANSMISSION_SERVICE_NAME:fiche-transmission-service}
+  config:
+    import: optional:configserver:${CONFIG_SERVER_URL:http://localhost:8888}
+
+server:
+  port: ${SERVER_PORT:8095}
+---
+eureka:
+  instance:
+    prefer-ip-address: true
+  server:
+    enable-self-preservation: false
+  client:
+    register-with-eureka: ${EUREKA_CLIENT_REGISTER_WITH_EUREKA:true}
+    fetch-registry: ${EUREKA_CLIENT_FETCH_REGISTRY:true}
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+
+---
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://${POSTGRES_DB_HOST:localhost}:${POSTGRES_DB_PORT:5432}/${FICHE_TRANSMISSION_SERVICE_DB:fiche_transmission_service}
+    username: ${POSTGRES_DB_USERNAME:appdev}
+    password: ${POSTGRES_DB_PASSWORD:appdev}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: POSTGRESQL
+    database-platform: ${SPRING_JPA_PROPERTIES_HIBERNATE_DATABASE_PLATFORM:org.hibernate.dialect.PostgreSQLDialect}
+partner:
+  url: ${PARTNER_URL:http://172.16.3.163:8095/api/bnde}
+openkm:
+  base-url: ${OKM_BASE_URL:http://51.89.135.226:8195/OpenKM}
+  username: ${OKM_USERNANE:okmAdmin}
+  password: ${OKM_USERNANE:0penKm@}
+  upload-path: ${OKM_UPLOAD_PATH:/okm:root/}
+  project-name: ${OKM_PROJECT_NAME:bulkloan}
+  download-uri: ${DOWNLOAD_URI:/frontend/Download}

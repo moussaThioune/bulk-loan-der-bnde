@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sib-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: sib-service
+  template:
+    metadata:
+      labels:
+        app: sib-service
+    spec:
+      containers:
+        - name: sib-service
+          image: sib-service:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8100
+          envFrom:
+            - configMapRef:
+                name: config-env

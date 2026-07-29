@@ -1,0 +1,99 @@
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+---
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+---
+openapi:
+  server:
+    url: ${FICHE_TRANS_URL}
+---
+spring:
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+  main:
+    allow-bean-definition-overriding=true:
+  mvc:
+    log-request-details: true
+  batch:
+    jdbc:
+      initialize-schema: always
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${SECURITY_TOKEN_ISSUER_URI}
+
+  logging:
+    level:
+      org.hibernate.SQL: DEBUG
+      org.hibernate.type.descriptor.sql: TRACE
+      org.keycloak: DEBUG
+---
+eureka:
+  instance:
+    prefer-ip-address: true
+    ip-address: ${MY_POD_IP:127.0.0.1}
+    hostname: ${FICHE_TRANSMISSION_SERVICE_NAME:fiche_transmission_service}
+    instance-id: ${FICHE_TRANSMISSION_SERVICE_NAME:fiche_transmission_service}:${random.value}
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://${EUREKA_SERVER:pi-eureka}:8761/eureka
+---
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://${POSTGRES_DB_HOST:localhost}:${POSTGRES_DB_PORT:5432}/${FICHE_TRANSMISSION_SERVICE_DB:fiche_transmission_service}
+    username: ${POSTGRES_DB_USERNAME:appdev}
+    password: ${POSTGRES_DB_PASSWORD:appdev}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: POSTGRESQL
+    database-platform: ${SPRING_JPA_PROPERTIES_HIBERNATE_DATABASE_PLATFORM:org.hibernate.dialect.PostgreSQLDialect}
+---
+keycloak:
+  audit:
+    url: ${KEYCLOAK_AUDIT_URL}
+  auth: ${KEYCLOAK_AUTH_URL}
+  adminRoleUrl: ${KEYCLOAK_ADMIN_ROLE_URL}
+  client-id: ${KEYCLOAK_CLIENT_ID}
+  client-secret: ${KEYCLOAK_CLIENT_SECRET}
+  grant-type: ${KEYCLOAK_GRANT_TYPE }
+  ssl-required: none
+  admin:
+    url: ${KEYCLOAK_ADMIN_URL}
+    username: ${KEYCLOAK_ADMIN_USERNAME}
+    password: ${KEYCLOAK_ADMIN_PASSWORD}
+    realm: ${KEYCLOAK_ADMIN_REALM}
+    client-id: ${KEYCLOAK_ADMIN_CLIENT_ID}
+    client-uuid: ${KEYCLOAK_ADMIN_CLIENT_UUID}
+    grant_type: ${KEYCLOAK_ADMIN_GRANT_TYPE}
+    client-secret: ${KEYCLOAK_ADMIN_CLIENT_SECRET}
+    client-credentials: ${KEYCLOAK_ADMIN_CLIENT_CREDENTIALS}
+    realm-certs: ${KEYCLOAK_ADMIN_REALM_CERTS}
+    bnde:
+      auth-server-url: ${KEYCLOAK_ADMIN_BNDE_AUTH_SERVER_URL}
+      realm: ${KEYCLOAK_ADMIN_BNDE_REALM}
+      client-id: ${KEYCLOAK_ADMIN_BNDE_CLIENT_ID}
+      username: ${KEYCLOAK_ADMIN_BNDE_USERNAME}
+      password: ${KEYCLOAK_ADMIN_BNDE_PASSWORD}
+      client-secret: ${KEYCLOAK_ADMIN_BNDE_CLIENT_SECRET}
+      client-credentials: ${KEYCLOAK_ADMIN_BNDE_CLIENT_CREDENTIALS}
+
+    locale:
+      auth-server-url:  ${KEYCLOAK_ADMIN_LOCALE_AUTH_SERVER_URL}
+      realm: ${KEYCLOAK_ADMIN_LOCALE_REALM}
+      client-id: ${KEYCLOAK_ADMIN_LOCALE_CLIENT_ID}
+      username: ${KEYCLOAK_ADMIN_LOCALE_USERNAME}
+      password: ${KEYCLOAK_ADMIN_LOCALE_PASSWORD}

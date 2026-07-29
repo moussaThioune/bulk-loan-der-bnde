@@ -1,0 +1,51 @@
+spring:
+  cloud:
+    gateway:
+      server:
+        webflux:
+          discovery:
+            locator:
+              enabled: true
+              lower-case-service-id: true
+---
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+---
+springdoc:
+  swagger-ui:
+    enabled: true
+    config-url: /v3/api-docs/swagger-config
+---
+spring:
+  security:
+    oauth2:
+      client:
+        registration:
+          keycloak:
+            client-id: ${SECURITY_CLIENT_ID}
+            client-secret: ${SECURITY_CLIENT_SECRET}
+            scope: openid, profile
+            authorization-grant-type: authorization_code
+            redirect-uri: "{baseUrl}/login/oauth2/code/{registrationId}"
+        provider:
+          keycloak:
+            issuer-uri: ${SECURITY_TOKEN_ISSUER_URI}
+
+      resourceserver:
+        jwt:
+          issuer-uri: ${SECURITY_TOKEN_ISSUER_URI}
+---
+eureka:
+  instance:
+    prefer-ip-address: true
+    hostname: ${GATEWAY_SERVER}
+    ip-address: ${MY_POD_IP:127.0.0.1}
+    instance-id: ${GATEWAY_SERVER}:${random.value}
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://${EUREKA_SERVER:eureka-server}:8761/eureka

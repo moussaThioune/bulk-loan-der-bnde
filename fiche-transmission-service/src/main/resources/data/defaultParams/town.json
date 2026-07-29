@@ -1,0 +1,647 @@
+[
+  {
+    "code": "5ffccac6d39dbb3ff9487f09",
+    "name": "PIKINE NORD",
+    "department": "5ffcc328d39dbb8770487e92"
+  },
+  {
+    "code": "5ffccac6d39dbb34d0487f16",
+    "name": "SANGALKAM",
+    "department": "5ffcc328d39dbbf5d6487e8e"
+  },
+  {
+    "code": "5ffccac6d39dbb2dde487f10",
+    "name": "BARGNY",
+    "department": "5ffcc328d39dbbf5d6487e8e"
+  },
+  {
+    "code": "5ffccac6d39dbb2272487f0e",
+    "name": "YEUMBEUL SUD",
+    "department": "5ffcc328d39dbb8770487e92"
+  },
+  {
+    "code": "5ffccac6d39dbb9a46487eff",
+    "name": "DALIFORT",
+    "department": "5ffcc328d39dbb8770487e92"
+  },
+  {
+    "code": "5ffccac6d39dbb0d87487ef1",
+    "name": "HLM",
+    "department": "5ffcc328d39dbb0e34487e8d"
+  },
+  {
+    "code": "5ffccac6d39dbb2c11487f0c",
+    "name": "THIAROYE GARE",
+    "department": "5ffcc328d39dbb8770487e92"
+  },
+  {
+    "code": "5ffccac6d39dbb848d487f14",
+    "name": "RUFISQUE EST",
+    "department": "5ffcc328d39dbbf5d6487e8e"
+  },
+  {
+    "code": "5ffccac6d39dbb5c8b487f1b",
+    "name": "BABA GARAGE",
+    "department": "5ffcc328d39dbb4f5f487e8f"
+  },
+  {
+    "code": "5ffccac6d39dbb90f4487f3a",
+    "name": "MISSIRAH",
+    "department": "5ffcc328d39dbbaa54487e93"
+  },
+  {
+    "code": "5ffccac7d39dbb17b2487fba",
+    "name": "NINEFECHA",
+    "department": "5ffcc328d39dbb1635487e9e"
+  },
+  {
+    "code": "5ffccac7d39dbb3d0d487ff6",
+    "name": "KANENE NDIOB",
+    "department": "5ffcc328d39dbb0c42487ea4"
+  },
+  {
+    "code": "5ffccac7d39dbb183a4880a0",
+    "name": "BOUTOUCOUFARA",
+    "department": "5ffcc328d39dbb48c8487eb1"
+  },
+  {
+    "code": "5ffccac7d39dbb8501488102",
+    "name": "TENGHORI",
+    "department": "5ffcc328d39dbb4a6e487eb8"
+  },
+  {
+    "code": "5ffccac7d39dbb546f487f7f",
+    "name": "KOUNGHEUL",
+    "department": "5ffcc328d39dbb9743487e99"
+  },
+  {
+    "code": "5ffccac7d39dbb7512487fdf",
+    "name": "NDORNA",
+    "department": "5ffcc328d39dbb16f4487ea2"
+  },
+  {
+    "code": "5ffccac7d39dbb71f748805c",
+    "name": "NDIAYENE PEINDAO",
+    "department": "5ffcc328d39dbb7ed2487eab"
+  },
+  {
+    "code": "5ffccac6d39dbb5260487f6a",
+    "name": "PATAR LIA",
+    "department": "5ffcc328d39dbb310b487e96"
+  },
+  {
+    "code": "5ffccac7d39dbb71eb487f93",
+    "name": "NDIAGO",
+    "department": "5ffcc328d39dbb24e8487e9b"
+  },
+  {
+    "code": "5ffccac7d39dbb654548806c",
+    "name": "DIAROUME",
+    "department": "5ffcc328d39dbb428f487ead"
+  },
+  {
+    "code": "5ffccac7d39dbb6716488070",
+    "name": "KANDION MANGANA",
+    "department": "5ffcc328d39dbb428f487ead"
+  },
+  {
+    "code": "5ffccac7d39dbb7e32488075",
+    "name": "BAGHERE",
+    "department": "5ffcc328d39dbbb6ef487eae"
+  },
+  {
+    "code": "5ffccac7d39dbb37324880b8",
+    "name": "KOUSSANAR",
+    "department": "5ffcc328d39dbbbd84487eb3"
+  },
+  {
+    "code": "5ffccac7d39dbbe3f7487fac",
+    "name": "KEUR MADONGO",
+    "department": "5ffcc328d39dbb3285487e9d"
+  },
+  {
+    "code": "5ffccac7d39dbb9428488012",
+    "name": "THIAMENE DJOLOF (THIAMENE PASS)",
+    "department": "5ffcc328d39dbb6190487ea5"
+  },
+  {
+    "code": "5ffccac7d39dbb53d448805a",
+    "name": "MEDINA NDIATHBE",
+    "department": "5ffcc328d39dbb7ed2487eab"
+  },
+  {
+    "code": "5ffccac7d39dbbf59b487f97",
+    "name": "DYA",
+    "department": "5ffcc328d39dbb69be487e9c"
+  },
+  {
+    "code": "5ffccac7d39dbb4678487fd8",
+    "name": "BIGNARABE",
+    "department": "5ffcc328d39dbb16f4487ea2"
+  },
+  {
+    "code": "5ffccac6d39dbb22bd487ee7",
+    "name": "BISCUITERIE",
+    "department": "5ffcc328d39dbb0e34487e8d"
+  },
+  {
+    "code": "5ffccac6d39dbb060b487f1e",
+    "name": "DINGUIRAYE",
+    "department": "5ffcc328d39dbb4f5f487e8f"
+  },
+  {
+    "code": "5ffccac6d39dbbc33e487eed",
+    "name": "GOREE",
+    "department": "5ffcc328d39dbb0e34487e8d"
+  },
+  {
+    "code": "5ffccac6d39dbbb905487ef3",
+    "name": "MERMOZ/SACRE-COEUR",
+    "department": "5ffcc328d39dbb0e34487e8d"
+  },
+  {
+    "code": "5ffccac6d39dbb6b2f487f28",
+    "name": "DIOURBEL",
+    "department": "5ffcc328d39dbb0fd3487e90"
+  },
+  {
+    "code": "5ffccac6d39dbbad25487eeb",
+    "name": "DIEUPPEUL DERKLE",
+    "department": "5ffcc328d39dbb0e34487e8d"
+  },
+  {
+    "code": "5ffccac6d39dbbf7c4487f07",
+    "name": "MBAO",
+    "department": "5ffcc328d39dbb8770487e92"
+  },
+  {
+    "code": "5ffccac6d39dbb5a5d487f5d",
+    "name": "KEUR SAMBA GUEYE",
+    "department": "5ffcc328d39dbb6d08487e95"
+  },
+  {
+    "code": "5ffccac6d39dbb8deb487f41",
+    "name": "TOUBA MBOUL",
+    "department": "5ffcc328d39dbbaa54487e93"
+  },
+  {
+    "code": "5ffccac6d39dbbc059487f36",
+    "name": "DAROU SALAM TYP",
+    "department": "5ffcc328d39dbbaa54487e93"
+  },
+  {
+    "code": "5ffccac6d39dbb222f487f3e",
+    "name": "TAIBA THIEKENE",
+    "department": "5ffcc328d39dbbaa54487e93"
+  },
+  {
+    "code": "5ffccac6d39dbb336f487f31",
+    "name": "TOUBA LAPPE",
+    "department": "5ffcc328d39dbb0fd3487e90"
+  },
+  {
+    "code": "5ffccac7d39dbb04ec488021",
+    "name": "NGUIDILE",
+    "department": "5ffcc328d39dbb17df487ea6"
+  },
+  {
+    "code": "5ffccac7d39dbbd574488034",
+    "name": "BOKIDIAWE",
+    "department": "5ffcc328d39dbb6127487ea8"
+  },
+  {
+    "code": "5ffccac7d39dbb7f29488038",
+    "name": "NGUIDJILOGNE",
+    "department": "5ffcc328d39dbb6127487ea8"
+  },
+  {
+    "code": "5ffccac7d39dbb432b4880b4",
+    "name": "NDAME",
+    "department": "5ffcc328d39dbb12b8487eb2"
+  },
+  {
+    "code": "5ffccac7d39dbb4e2d4880d3",
+    "name": "KEUR MOUSSEU (KEUR MOUSSA)",
+    "department": "5ffcc328d39dbb83f4487eb5"
+  },
+  {
+    "code": "5ffccac7d39dbbef52487f7c",
+    "name": "FASS THIEKENE",
+    "department": "5ffcc328d39dbb9743487e99"
+  },
+  {
+    "code": "5ffccac7d39dbb8669487f87",
+    "name": "KHELCOM",
+    "department": "5ffcc328d39dbb4051487e9a"
+  },
+  {
+    "code": "5ffccac7d39dbb4c88487ffe",
+    "name": "SAGATA GUETH",
+    "department": "5ffcc328d39dbb0c42487ea4"
+  },
+  {
+    "code": "5ffccac7d39dbb4556488030",
+    "name": "SEMME",
+    "department": "5ffcc328d39dbb5ce3487ea7"
+  },
+  {
+    "code": "5ffccac7d39dbbbd54488085",
+    "name": "BEMET BIDJINI",
+    "department": "5ffcc328d39dbba84c487eaf"
+  },
+  {
+    "code": "5ffccac7d39dbb4cad4880cb",
+    "name": "SANDIARA",
+    "department": "5ffcc328d39dbb89c0487eb4"
+  },
+  {
+    "code": "5ffccac7d39dbb6af14880cf",
+    "name": "THIADIAYE",
+    "department": "5ffcc328d39dbb89c0487eb4"
+  },
+  {
+    "code": "5ffccac7d39dbb5bfa4880d1",
+    "name": "FANDENE",
+    "department": "5ffcc328d39dbb83f4487eb5"
+  },
+  {
+    "code": "5ffccac7d39dbb4c85487fc7",
+    "name": "SARAYA",
+    "department": "5ffcc328d39dbbd86b487ea0"
+  },
+  {
+    "code": "5ffccac7d39dbb828d488002",
+    "name": "TOUBA MERINA",
+    "department": "5ffcc328d39dbb0c42487ea4"
+  },
+  {
+    "code": "5ffccac7d39dbb16a6488062",
+    "name": "FASS NGOM",
+    "department": "5ffcc328d39dbb4976487eac"
+  },
+  {
+    "code": "5ffccac7d39dbb80f3487fa3",
+    "name": "SIBASSOR",
+    "department": "5ffcc328d39dbb69be487e9c"
+  },
+  {
+    "code": "5ffccac7d39dbb2d20488108",
+    "name": "SANTHIABA MANJAQUE",
+    "department": "5ffcc328d39dbb5ea8487eb9"
+  },
+  {
+    "code": "5ffccac7d39dbbd6f6487fdc",
+    "name": "KEREWANE",
+    "department": "5ffcc328d39dbb16f4487ea2"
+  },
+  {
+    "code": "5ffccac7d39dbba025487fe8",
+    "name": "MEDINA GOUNASS",
+    "department": "5ffcc328d39dbba501487ea3"
+  },
+  {
+    "code": "5ffccac6d39dbb0ae1487f1c",
+    "name": "BAMBEY",
+    "department": "5ffcc328d39dbb4f5f487e8f"
+  },
+  {
+    "code": "5ffccac6d39dbbde67487ef2",
+    "name": "MEDINA",
+    "department": "5ffcc328d39dbb0e34487e8d"
+  },
+  {
+    "code": "5ffccac6d39dbba4ec487ef6",
+    "name": "PARCELLES ASSAINIES",
+    "department": "5ffcc328d39dbb0e34487e8d"
+  },
+  {
+    "code": "5ffccac6d39dbb935a487f52",
+    "name": "TATTAGUINE",
+    "department": "5ffcc328d39dbb2959487e94"
+  },
+  {
+    "code": "5ffccac6d39dbb2565487f4b",
+    "name": "MBELLACADIAO",
+    "department": "5ffcc328d39dbb2959487e94"
+  },
+  {
+    "code": "5ffccac6d39dbb5305487f4f",
+    "name": "NIAKHAR",
+    "department": "5ffcc328d39dbb2959487e94"
+  },
+  {
+    "code": "5ffccac6d39dbb2add487f51",
+    "name": "PATAR",
+    "department": "5ffcc328d39dbb2959487e94"
+  },
+  {
+    "code": "5ffccac6d39dbb1028487f39",
+    "name": "MBACKE",
+    "department": "5ffcc328d39dbbaa54487e93"
+  },
+  {
+    "code": "5ffccac6d39dbb47f0487f60",
+    "name": "NIORO ALASSANE TALL",
+    "department": "5ffcc328d39dbb6d08487e95"
+  },
+  {
+    "code": "5ffccac6d39dbb66c7487f2e",
+    "name": "PATAR",
+    "department": "5ffcc328d39dbb0fd3487e90"
+  },
+  {
+    "code": "5ffccac7d39dbb3e2c487f89",
+    "name": "NDIOBENE SAMBA LAMA",
+    "department": "5ffcc328d39dbb4051487e9a"
+  },
+  {
+    "code": "5ffccac7d39dbb2438487fe4",
+    "name": "KANDIA",
+    "department": "5ffcc328d39dbba501487ea3"
+  },
+  {
+    "code": "5ffccac7d39dbb8e59488057",
+    "name": "GUEDE VILLAGE",
+    "department": "5ffcc328d39dbb7ed2487eab"
+  },
+  {
+    "code": "5ffccac7d39dbb455448806f",
+    "name": "INOR",
+    "department": "5ffcc328d39dbb428f487ead"
+  },
+  {
+    "code": "5ffccac7d39dbbee9c488094",
+    "name": "BELE",
+    "department": "5ffcc328d39dbb5c9a487eb0"
+  },
+  {
+    "code": "5ffccac7d39dbb3eb4487f7d",
+    "name": "GAINTE PATHE",
+    "department": "5ffcc328d39dbb9743487e99"
+  },
+  {
+    "code": "5ffccac7d39dbbc1b8488035",
+    "name": "DABIA",
+    "department": "5ffcc328d39dbb6127487ea8"
+  },
+  {
+    "code": "5ffccac7d39dbbbbc94880bf",
+    "name": "TAMBACOUNDA",
+    "department": "5ffcc328d39dbbbd84487eb3"
+  },
+  {
+    "code": "5ffccac7d39dbb64274880f6",
+    "name": "DJIBIDIONE",
+    "department": "5ffcc328d39dbb4a6e487eb8"
+  },
+  {
+    "code": "5ffccac7d39dbbe4994880fe",
+    "name": "OULAMPANE",
+    "department": "5ffcc328d39dbb4a6e487eb8"
+  },
+  {
+    "code": "5ffccac7d39dbb54d1488101",
+    "name": "SUELLE",
+    "department": "5ffcc328d39dbb4a6e487eb8"
+  },
+  {
+    "code": "5ffccac7d39dbb4ea24880ae",
+    "name": "KOAR",
+    "department": "5ffcc328d39dbb48c8487eb1"
+  },
+  {
+    "code": "5ffccac7d39dbb14d4487fe2",
+    "name": "BONCONTO",
+    "department": "5ffcc328d39dbba501487ea3"
+  },
+  {
+    "code": "5ffccac7d39dbbc748487f96",
+    "name": "PANAL OUOLOF",
+    "department": "5ffcc328d39dbb24e8487e9b"
+  },
+  {
+    "code": "5ffccac7d39dbb5c47488044",
+    "name": "GAE",
+    "department": "5ffcc328d39dbb1ec8487eaa"
+  },
+  {
+    "code": "5ffccac7d39dbb3f0f48805d",
+    "name": "NDIOUM",
+    "department": "5ffcc328d39dbb7ed2487eab"
+  },
+  {
+    "code": "5ffccac7d39dbb6340487fce",
+    "name": "KOLDA",
+    "department": "5ffcc328d39dbb0fe2487ea1"
+  },
+  {
+    "code": "5ffccac7d39dbbcec7488058",
+    "name": "MBOLO BIRANE",
+    "department": "5ffcc328d39dbb7ed2487eab"
+  },
+  {
+    "code": "5ffccac7d39dbb2fea487f9c",
+    "name": "KEUR SOCE",
+    "department": "5ffcc328d39dbb69be487e9c"
+  },
+  {
+    "code": "5ffccac7d39dbb65c6487fab",
+    "name": "KEUR MADIABEL",
+    "department": "5ffcc328d39dbb3285487e9d"
+  },
+  {
+    "code": "5ffccac7d39dbb24d3488029",
+    "name": "DEMBANCANE",
+    "department": "5ffcc328d39dbb5ce3487ea7"
+  },
+  {
+    "code": "5ffccac7d39dbb678748806e",
+    "name": "FAOUNE",
+    "department": "5ffcc328d39dbb428f487ead"
+  },
+  {
+    "code": "5ffccac7d39dbb8b24488074",
+    "name": "TANKON",
+    "department": "5ffcc328d39dbb428f487ead"
+  },
+  {
+    "code": "5ffccac7d39dbbe1ea487f82",
+    "name": "MISSIRAH WADENE",
+    "department": "5ffcc328d39dbb9743487e99"
+  },
+  {
+    "code": "5ffccac7d39dbb899b488008",
+    "name": "DODJI",
+    "department": "5ffcc328d39dbb6190487ea5"
+  },
+  {
+    "code": "5ffccac7d39dbb3dfa488026",
+    "name": "THIAMENE CAYOR",
+    "department": "5ffcc328d39dbb17df487ea6"
+  },
+  {
+    "code": "5ffccac7d39dbb16dd488007",
+    "name": "DEALI",
+    "department": "5ffcc328d39dbb6190487ea5"
+  },
+  {
+    "code": "5ffccac7d39dbbc88d488051",
+    "name": "DOUMGA LAO",
+    "department": "5ffcc328d39dbb7ed2487eab"
+  },
+  {
+    "code": "5ffccac7d39dbbf9a44880be",
+    "name": "SINTHIOU MALEME",
+    "department": "5ffcc328d39dbbbd84487eb3"
+  },
+  {
+    "code": "5ffccac7d39dbb7793488036",
+    "name": "MATAM",
+    "department": "5ffcc328d39dbb6127487ea8"
+  },
+  {
+    "code": "5ffccac7d39dbb903f488093",
+    "name": "BALLOU",
+    "department": "5ffcc328d39dbb5c9a487eb0"
+  },
+  {
+    "code": "5ffccac7d39dbb9a944880c9",
+    "name": "POPENGUINE",
+    "department": "5ffcc328d39dbb89c0487eb4"
+  },
+  {
+    "code": "5ffccac7d39dbb3e4c4880c6",
+    "name": "NGAPAROU",
+    "department": "5ffcc328d39dbb89c0487eb4"
+  },
+  {
+    "code": "5ffccac7d39dbb11fd488081",
+    "name": "SIMBANDI BRASSOU",
+    "department": "5ffcc328d39dbbb6ef487eae"
+  },
+  {
+    "code": "5ffccac7d39dbb84d24880ea",
+    "name": "NGANDIOUF",
+    "department": "5ffcc328d39dbb4c8a487eb7"
+  },
+  {
+    "code": "5ffccac6d39dbb2939487f00",
+    "name": "DIACK SAO",
+    "department": "5ffcc328d39dbb8770487e92"
+  },
+  {
+    "code": "5ffccac7d39dbb73ed487f8c",
+    "name": "DARA MBOSS",
+    "department": "5ffcc328d39dbb24e8487e9b"
+  },
+  {
+    "code": "5ffccac7d39dbb1b5648802c",
+    "name": "NDENDORY",
+    "department": "5ffcc328d39dbb5ce3487ea7"
+  },
+  {
+    "code": "5ffccac6d39dbb8130487f1f",
+    "name": "GAWANE",
+    "department": "5ffcc328d39dbb4f5f487e8f"
+  },
+  {
+    "code": "5ffccac6d39dbbea7f487f24",
+    "name": "NGOYE",
+    "department": "5ffcc328d39dbb4f5f487e8f"
+  },
+  {
+    "code": "5ffccac6d39dbb1d7b487ef7",
+    "name": "PATTE D'OIE",
+    "department": "5ffcc328d39dbb0e34487e8d"
+  },
+  {
+    "code": "5ffccac6d39dbb4e3b487f0b",
+    "name": "THIAROYE /MER",
+    "department": "5ffcc328d39dbb8770487e92"
+  },
+  {
+    "code": "5ffccac6d39dbb3fd8487f1d",
+    "name": "DANGALMA",
+    "department": "5ffcc328d39dbb4f5f487e8f"
+  },
+  {
+    "code": "5ffccac6d39dbbc861487f06",
+    "name": "MALIKA",
+    "department": "5ffcc328d39dbb8770487e92"
+  },
+  {
+    "code": "5ffccac6d39dbbdddb487f26",
+    "name": "THIAKAR",
+    "department": "5ffcc328d39dbb4f5f487e8f"
+  },
+  {
+    "code": "5ffccac6d39dbbcd63487f3b",
+    "name": "NDIOUMANE TAIBA THIEKENE",
+    "department": "5ffcc328d39dbbaa54487e93"
+  },
+  {
+    "code": "5ffccac6d39dbb741e487f4e",
+    "name": "DIOFFIOR",
+    "department": "5ffcc328d39dbb2959487e94"
+  },
+  {
+    "code": "5ffccac6d39dbb54d5487f45",
+    "name": "DIARRERE",
+    "department": "5ffcc328d39dbb2959487e94"
+  },
+  {
+    "code": "5ffccac6d39dbbb8de487f37",
+    "name": "KAEL",
+    "department": "5ffcc328d39dbbaa54487e93"
+  },
+  {
+    "code": "5ffccac6d39dbb0871487f42",
+    "name": "TOUBA MOSQUEE",
+    "department": "5ffcc328d39dbbaa54487e93"
+  },
+  {
+    "code": "5ffccac6d39dbbb1cb487f2b",
+    "name": "NDINDY",
+    "department": "5ffcc328d39dbb0fd3487e90"
+  },
+  {
+    "code": "5ffccac6d39dbb54ec487f53",
+    "name": "THIARE NDIALGUI",
+    "department": "5ffcc328d39dbb2959487e94"
+  },
+  {
+    "code": "68357559b02c8e3f9ff9da40",
+    "name": "Banjul",
+    "department": "6835754db02c8e3f9ff9da2f"
+  },
+  {
+    "code": "68357563b02c8e3f9ff9da51",
+    "name": "Tobacco Road",
+    "department": "6835754db02c8e3f9ff9da2f"
+  },
+  {
+    "code": "6835756db02c8e3f9ff9da58",
+    "name": "Half Die",
+    "department": "6835754db02c8e3f9ff9da2f"
+  },
+  {
+    "code": "68357575b02c8e3f9ff9da5f",
+    "name": "New Town",
+    "department": "6835754db02c8e3f9ff9da2f"
+  },
+  {
+    "code": "6835757bb02c8e3f9ff9da66",
+    "name": "Campama",
+    "department": "6835754db02c8e3f9ff9da2f"
+  },
+  {
+    "code": "68357581b02c8e3f9ff9da6d",
+    "name": "Box Bar",
+    "department": "6835754db02c8e3f9ff9da2f"
+  },
+  {
+    "code": "6835758db02c8e3f9ff9da7e",
+    "name": "Albert Market",
+    "department": "6835754db02c8e3f9ff9da2f"
+  }
+]

@@ -1,0 +1,117 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: config-env
+  namespace: default
+data:
+  CONFIG_SERVER_NAME: "config-server"
+  CONFIG_SERVER_PORT: "8888"
+  EUREKA_SERVER_NAME: "eureka-server"
+  EUREKA_SERVER_PORT: "8761"
+  EUREKA_CLIENT_REGISTER_WITH_EUREKA: "true"
+  EUREKA_CLIENT_FETCH_REGISTRY: "true"
+  GATEWAY_SERVER_PORT: "8000"
+  GATEWAY_SERVER_NAME: "gateway-server"
+  GATEWAY_SERVER_URL: "http://gateway-server:8000"
+  FICHE_TRANSMISSION_SERVICE_DB: "fiche_transmission_service"
+  FICHE_TRANSMISSION_SERVICE_NAME: "fiche-transmission-service"
+  FICHE_TRANSMISSION_SERVICE_PORT: "8100"
+  SECURITY_CLIENT_ID: "stt_client"
+  SECURITY_CLIENT_SECRET: "7ouNIqa0RlvdU6xRMUmCgbVR2hxEa3MC"
+  SECURITY_TOKEN_ISSUER_URI: "https://keycloak-prod.bnde.sn:8443/auth/realms/master"
+  POSTGRES_DB_PASSWORD: "P@sser654321"
+  POSTGRES_DB_USERNAME: "postgres"
+  POSTGRES_DB_HOST: "146.59.147.234"
+  POSTGRES_DB_PORT: "5432"
+  CONFIG_SERVER_URL: "http://config-server:8888"
+  EUREKA_SERVER_URL: "http://eureka-server:8761/eureka"
+  SPRING_CLOUD_CONFIG_REPO: "file:/config-repo"
+
+  # Security - OAuth2 Resource Server
+  SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_ISSUER_URI: "https://keycloak-prod.bnde.sn:8443/auth/realms/master"
+  SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_JWK_SET_URI: "https://keycloak-prod.bnde.sn:8443/auth/realms/master/protocol/openid-connect/certs"
+
+  # Spring Main
+  SPRING_MAIN_ALLOW_BEAN_DEFINITION_OVERRIDING: "true"
+
+  # Logging
+  LOGGING_LEVEL_ROOT: "INFO"
+  SPRING_OUTPUT_ANSI_ENABLED: "always"
+
+
+  # JPA/Hibernate
+  SPRING_JPA_HIBERNATE_DDL_AUTO: "update"
+  SPRING_JPA_PROPERTIES_HIBERNATE_CONNECTION_USEUNICODE: "true"
+  SPRING_JPA_PROPERTIES_HIBERNATE_CONNECTION_CHARACTERENCODING: "UTF-8"
+  SPRING_JPA_PROPERTIES_HIBERNATE_CONNECTION_CHARSET: "UTF-8"
+
+  # Debug Mode
+  DEBUG: "true"
+  TRACE: "true"
+
+  # Admin Service URLs
+  ADMIN_DEVICE_TOKEN_URL: "http://172.17.11.140:30012/api/device-token/{username}"
+  ADMIN_SEND_TO_TOKEN_URL: "http://172.17.11.140:30012/api/send-to-token"
+
+  # Keycloak Configuration
+  KEYCLOAK_USERS_URL: "https://keycloak-prod.bnde.sn:8443/auth/admin/realms/master/roles/"
+  KEYCLOAK_INTROSPECTION_URL: "https://keycloak-prod.bnde.sn:8443/auth/realms/master/protocol/openid-connect/token/introspect"
+  KEYCLOAK_AUDIT_URL: "http://localhost:8585/api/audit/create"
+  KEYCLOAK_AUTH_URL: "https://keycloak-prod.bnde.sn:8443/auth/realms/master/protocol/openid-connect/token"
+  KEYCLOAK_ADMIN_ROLE_URL: "https://keycloak-prod.bnde.sn:8443/auth/admin/realms/master/roles"
+  KEYCLOAK_CLIENT_ID: "stt_client"
+  KEYCLOAK_CLIENT_SECRET: "7ouNIqa0RlvdU6xRMUmCgbVR2hxEa3MC"
+  KEYCLOAK_GRANT_TYPE: "password"
+  KEYCLOAK_SSL_REQUIRED: "none"
+
+  # Keycloak Admin Configuration
+  KEYCLOAK_ADMIN_URL: "https://keycloak-prod.bnde.sn:8443/auth"
+  KEYCLOAK_ADMIN_USERNAME: "admin"
+  KEYCLOAK_ADMIN_PASSWORD: "k3yclo@k2025"
+  KEYCLOAK_ADMIN_REALM: "master"
+  KEYCLOAK_ADMIN_CLIENT_ID: "admin-cli"
+  KEYCLOAK_ADMIN_CLIENT_UUID: "8b0d0c9c-94a7-44fd-a994-dcf5b6be6075"
+  KEYCLOAK_ADMIN_GRANT_TYPE: "password"
+  KEYCLOAK_ADMIN_CLIENT_SECRET: "7ouNIqa0RlvdU6xRMUmCgbVR2hxEa3MC"
+  KEYCLOAK_ADMIN_CLIENT_CREDENTIALS: "client_credentials"
+  KEYCLOAK_ADMIN_REALM_CERTS: "https://keycloak-prod.bnde.sn:8443/auth/realms/master/protocol/openid-connect/certs"
+
+  # Keycloak BNDE Configuration
+  KEYCLOAK_ADMIN_BNDE_AUTH_SERVER_URL: "https://keycloak-prod.bnde.sn:8443/auth"
+  KEYCLOAK_ADMIN_BNDE_REALM: "master"
+  KEYCLOAK_ADMIN_BNDE_CLIENT_ID: "stt_client"
+  KEYCLOAK_ADMIN_BNDE_USERNAME: "keycloak"
+  KEYCLOAK_ADMIN_BNDE_PASSWORD: "k3yclo@k2025"
+  KEYCLOAK_ADMIN_BNDE_CLIENT_SECRET: "7ouNIqa0RlvdU6xRMUmCgbVR2hxEa3MC"
+  KEYCLOAK_ADMIN_BNDE_CLIENT_CREDENTIALS: "client_credentials"
+
+  # Keycloak Locale Configuration
+  KEYCLOAK_ADMIN_LOCALE_AUTH_SERVER_URL: "https://keycloak-prod.bnde.sn:8443/auth"
+  KEYCLOAK_ADMIN_LOCALE_REALM: "master"
+  KEYCLOAK_ADMIN_LOCALE_CLIENT_ID: "stt_client"
+  KEYCLOAK_ADMIN_LOCALE_USERNAME: "keycloak"
+  KEYCLOAK_ADMIN_LOCALE_PASSWORD: "k3yclo@k2025"
+
+  # JWT Configuration
+  APP_JWT_SECRET: "9a2f8c4e6b0d71f3e8b925a45747f894a3d6bc70fa8d5e21a15a6d8c3b9a0e7c"
+  APP_JWT_EXPIRATION_IN_MS: "900000"
+
+  # Feign Client Configuration
+  FEIGN_CLIENT_CONFIG_DEFAULT_RETRYER_PERIOD: "1000"
+  FEIGN_CLIENT_CONFIG_DEFAULT_RETRYER_MAX_PERIOD: "5000"
+  FEIGN_CLIENT_CONFIG_DEFAULT_RETRYER_MAX_ATTEMPTS: "3"
+
+  # ----------------------------------
+
+  # MVC Configuration
+  SPRING_MVC_LOG_REQUEST_DETAILS: "true"
+
+  # Logging Configuration
+  LOGGING_LEVEL_SPRING_WEB: "DEBUG"
+  LOGGING_LEVEL_SPRING_BOOT_AUTOCONFIGURE_WEB: "DEBUG"
+  LOGGING_LEVEL_HIBERNATE_SQL: "DEBUG"
+  LOGGING_LEVEL_HIBERNATE_TYPE_DESCRIPTOR_SQL: "TRACE"
+  LOGGING_LEVEL_KEYCLOAK: "DEBUG"
+
+  # Spring Batch
+  SPRING_BATCH_JDBC_INITIALIZE_SCHEMA: "always"

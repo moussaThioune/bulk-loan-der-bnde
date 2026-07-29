@@ -1,0 +1,16 @@
+package org.stt.sib_service.dto.amplitude;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+public class CancelFundReservationResultDTO {
+    private String statusCode;
+    private String message;
+    private String rawResponse;
+}

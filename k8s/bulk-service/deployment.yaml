@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: bulk-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: bulk-service
+  template:
+    metadata:
+      labels:
+        app: bulk-service
+    spec:
+      containers:
+        - name: bulk-service
+          image: bulk-service:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8995
+          envFrom:
+            - configMapRef:
+                name: config-env

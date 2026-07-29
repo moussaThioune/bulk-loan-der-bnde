@@ -1,0 +1,15 @@
+[
+  { "code": "5eaef788aff03a03815d56c8", "name": "Elevage" },
+  { "code": "633f027c8dbbdf0013c33c21", "name": "Énergies" },
+  { "code": "5eaef7a4aff03a03815d56ca", "name": "Tourisme" },
+  { "code": "5eaef798aff03a03815d56c9", "name": "Artisanat" },
+  { "code": "5eaef7bbaff03a03815d56cb", "name": "Industrie culturelle" },
+  { "code": "5eaef7fdaff03a03815d56ce", "name": "Transport et Logistiques" },
+  { "code": "5eaef809aff03a03815d56cf", "name": "Technologie et Innovation" },
+  { "code": "5eaef81caff03a03815d56d0", "name": "Services" },
+  { "code": "5eaef76daff03a03815d56c6", "name": "Agriculture" },
+  { "code": "5eaef7e1aff03a03815d56cd", "name": "Infrastructures" },
+  { "code": "5eaef77eaff03a03815d56c7", "name": "Pêche et Aquaculture" },
+  { "code": "672bd3c5ee2a6e650666aa58", "name": "Transformation" },
+  { "code": "672bd6c6ee2a6e65066706ee", "name": "Industrie" }
+]

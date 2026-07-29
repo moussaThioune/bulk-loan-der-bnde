@@ -1,0 +1,136 @@
+spring:
+  application:
+    name: ${ADMIN_SERVICE_NAME:admin-service}
+  main:
+    allow-bean-definition-overriding: ${SPRING_MAIN_ALLOW_BEAN_DEFINITION_OVERRIDING:true}
+  mvc:
+    log-request-details: ${SPRING_MVC_LOG_REQUEST_DETAILS:true}
+  logging:
+    level:
+      org.springframework.web: ${LOGGING_LEVEL_SPRING_WEB:DEBUG}
+      org.springframework.boot.autoconfigure.web: ${LOGGING_LEVEL_SPRING_BOOT_AUTOCONFIGURE_WEB:DEBUG}
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_ISSUER_URI:https://keycloak-prod.bnde.sn:8443/auth/realms/master}
+          jwk-set-uri: ${SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_JWK_SET_URI:https://keycloak-prod.bnde.sn:8443/auth/realms/master/protocol/openid-connect/certs}
+  cloud:
+    config:
+      enabled: false
+      uri: ${CONFIG_SERVER_URL:http://config-server:8888}
+      fail-fast: false
+    discovery:
+      enabled: true
+  batch:
+    jdbc:
+      initialize-schema: ${SPRING_BATCH_JDBC_INITIALIZE_SCHEMA:always}
+  output:
+    ansi:
+      enabled: ${SPRING_OUTPUT_ANSI_ENABLED:always}
+
+logging:
+  level:
+    root: ${LOGGING_LEVEL_ROOT:INFO}
+    org.hibernate.SQL: ${LOGGING_LEVEL_HIBERNATE_SQL:DEBUG}
+    org.hibernate.type.descriptor.sql: ${LOGGING_LEVEL_HIBERNATE_TYPE_DESCRIPTOR_SQL:TRACE}
+    org.keycloak: ${LOGGING_LEVEL_KEYCLOAK:DEBUG}
+
+debug: ${DEBUG:true}
+trace: ${TRACE:true}
+
+server:
+  port: 8100
+
+eureka:
+  instance:
+    hostname: ${EUREKA_SERVER:eureka-server}
+    prefer-ip-address: true
+  client:
+    register-with-eureka: ${EUREKA_CLIENT_REGISTER_WITH_EUREKA:false}
+    fetch-registry: ${EUREKA_CLIENT_FETCH_REGISTRY:false}
+    service-url:
+      defaultZone: http://${EUREKA_SERVER:eureka-server}:8761/eureka/
+
+---
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://${POSTGRES_DB_HOST:localhost}:${POSTGRES_DB_PORT:5432}/${FICHE_TRANSMISSION_SERVICE_DB:fiche_transmission_service}
+    username: ${POSTGRES_DB_USERNAME:appdev}
+    password: ${POSTGRES_DB_PASSWORD:appdev}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: POSTGRESQL
+    database-platform: ${SPRING_JPA_PROPERTIES_HIBERNATE_DATABASE_PLATFORM:org.hibernate.dialect.PostgreSQLDialect}
+
+keycloak:
+  audit:
+    url: ${KEYCLOAK_AUDIT_URL}
+  base-url: ${KEYCLOAK_BASE_URL:https://keycloak-prod.bnde.sn:8443}
+  token-uri: ${KEYCLOAK_TOKEN_URI:/auth/realms/master/protocol/openid-connect/token}
+  auth: ${KEYCLOAK_AUTH_URL}
+  keycloak_users: ${KEYCLOAK_USERS_URL:https://keycloak-prod.bnde.sn:8443/auth/admin/realms/master/roles/}
+  intropection_url: ${KEYCLOAK_INTROSPECTION_URL}
+  adminRoleUrl: ${KEYCLOAK_ADMIN_ROLE_URL}
+  client-id: ${KEYCLOAK_CLIENT_ID:stt_client}
+  client-secret: ${KEYCLOAK_CLIENT_SECRET}
+  grant-type: ${KEYCLOAK_GRANT_TYPE}
+  ssl-required: ${KEYCLOAK_SSL_REQUIRED}
+  admin:
+    url: ${KEYCLOAK_ADMIN_URL}
+    username: ${KEYCLOAK_ADMIN_USERNAME:admin}
+    password: ${KEYCLOAK_ADMIN_PASSWORD:k3yclo@k2025}
+    realm: ${KEYCLOAK_ADMIN_REALM:master}
+    client-id: ${KEYCLOAK_ADMIN_CLIENT_ID}
+    client-uuid: ${KEYCLOAK_ADMIN_CLIENT_UUID}
+    grant_type: ${KEYCLOAK_ADMIN_GRANT_TYPE}
+    client-secret: ${KEYCLOAK_ADMIN_CLIENT_SECRET}
+    client-credentials: ${KEYCLOAK_ADMIN_CLIENT_CREDENTIALS}
+    realm-certs: ${KEYCLOAK_ADMIN_REALM_CERTS}
+    bnde:
+      auth-server-url: ${KEYCLOAK_ADMIN_BNDE_AUTH_SERVER_URL}
+      realm: ${KEYCLOAK_ADMIN_BNDE_REALM}
+      client-id: ${KEYCLOAK_ADMIN_BNDE_CLIENT_ID}
+      username: ${KEYCLOAK_ADMIN_BNDE_USERNAME}
+      password: ${KEYCLOAK_ADMIN_BNDE_PASSWORD}
+      client-secret: ${KEYCLOAK_ADMIN_BNDE_CLIENT_SECRET}
+      client-credentials: ${KEYCLOAK_ADMIN_BNDE_CLIENT_CREDENTIALS}
+    locale:
+      auth-server-url: ${KEYCLOAK_ADMIN_LOCALE_AUTH_SERVER_URL}
+      realm: ${KEYCLOAK_ADMIN_LOCALE_REALM}
+      client-id: ${KEYCLOAK_ADMIN_LOCALE_CLIENT_ID}
+      username: ${KEYCLOAK_ADMIN_LOCALE_USERNAME}
+      password: ${KEYCLOAK_ADMIN_LOCALE_PASSWORD}
+
+app:
+  jwt:
+    secret: ${APP_JWT_SECRET}
+    expiration-in-ms: ${APP_JWT_EXPIRATION_IN_MS}
+
+feign:
+  client:
+    config:
+      default:
+        retryer:
+          period: ${FEIGN_CLIENT_CONFIG_DEFAULT_RETRYER_PERIOD:1000}
+          max-period: ${FEIGN_CLIENT_CONFIG_DEFAULT_RETRYER_MAX_PERIOD:5000}
+          max-attempts: ${FEIGN_CLIENT_CONFIG_DEFAULT_RETRYER_MAX_ATTEMPTS:3}
+
+admin:
+  device-token-url: ${ADMIN_DEVICE_TOKEN_URL}
+  send-to-token-url: ${ADMIN_SEND_TO_TOKEN_URL}
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    try-it-out-enabled: true
+    display-request-duration: true
+    persist-authorization: true
+    oauth:
+      client-id: ${KEYCLOAK_CLIENT_ID:stt_client}
+      client-secret: ${KEYCLOAK_CLIENT_SECRET}
+      use-basic-authentication-with-access-code-grant: false

@@ -1,0 +1,94 @@
+spring:
+  application:
+    name: ${SPRING_APPLICATION_NAME:admin-service}
+  config:
+    import: optional:configserver:${CONFIG_SERVER_URL:http://localhost:8888}
+    discovery:
+      enabled: ${SPRING_APPLICATION_DISCOVERY_ENABLED:true}
+  cloud:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_ISSUER_URI}
+          jwk-set-uri: ${SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_JWK_SET_URI}
+  logging:
+    level:
+      root: ${LOGGING_LEVEL_ROOT:INFO}
+  output:
+    ansi:
+      enabled: ${SPRING_OUTPUT_ANSI_ENABLED:always}
+
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: ${SPRING_JPA_HIBERNATE_DDL_AUTO:update}
+    properties:
+      hibernate:
+        database-platform: ${SPRING_JPA_PROPERTIES_HIBERNATE_DATABASE_PLATFORM:org.hibernate.dialect.PostgreSQLDialect}
+debug: ${DEBUG:true}
+trace: ${TRACE:true}
+
+admin:
+  device-token:
+    url: ${ADMIN_DEVICE_TOKEN_URL}
+  send-to-token:
+    url: ${ADMIN_SEND_TO_TOKEN_URL}
+
+keycloak:
+  keycloak_users: ${KEYCLOAK_USERS_URL}
+  intropection_url: ${KEYCLOAK_INTROSPECTION_URL}
+  audit:
+    url: ${KEYCLOAK_AUDIT_URL}
+  auth: ${KEYCLOAK_AUTH_URL}
+  adminRoleUrl: ${KEYCLOAK_ADMIN_ROLE_URL}
+  client-id: ${KEYCLOAK_CLIENT_ID}
+  client-secret: ${KEYCLOAK_CLIENT_SECRET}
+  grant-type: ${KEYCLOAK_GRANT_TYPE}
+  ssl-required: ${KEYCLOAK_SSL_REQUIRED:none}
+  admin:
+    url: ${KEYCLOAK_ADMIN_URL}
+    username: ${KEYCLOAK_ADMIN_USERNAME}
+    password: ${KEYCLOAK_ADMIN_PASSWORD}
+    realm: ${KEYCLOAK_ADMIN_REALM}
+    client-id: ${KEYCLOAK_ADMIN_CLIENT_ID}
+    client-uuid: ${KEYCLOAK_ADMIN_CLIENT_UUID}
+    grant_type: ${KEYCLOAK_ADMIN_GRANT_TYPE}
+    client-secret: ${KEYCLOAK_ADMIN_CLIENT_SECRET}
+    client-credentials: ${KEYCLOAK_ADMIN_CLIENT_CREDENTIALS}
+    realm-certs: ${KEYCLOAK_ADMIN_REALM_CERTS}
+    bnde:
+      auth-server-url: ${KEYCLOAK_ADMIN_BNDE_AUTH_SERVER_URL}
+      realm: ${KEYCLOAK_ADMIN_BNDE_REALM}
+      client-id: ${KEYCLOAK_ADMIN_BNDE_CLIENT_ID}
+      username: ${KEYCLOAK_ADMIN_BNDE_USERNAME}
+      password: ${KEYCLOAK_ADMIN_BNDE_PASSWORD}
+      client-secret: ${KEYCLOAK_ADMIN_BNDE_CLIENT_SECRET}
+      client-credentials: ${KEYCLOAK_ADMIN_BNDE_CLIENT_CREDENTIALS}
+    locale:
+      auth-server-url: ${KEYCLOAK_ADMIN_LOCALE_AUTH_SERVER_URL}
+      realm: ${KEYCLOAK_ADMIN_LOCALE_REALM}
+      client-id: ${KEYCLOAK_ADMIN_LOCALE_CLIENT_ID}
+      username: ${KEYCLOAK_ADMIN_LOCALE_USERNAME}
+      password: ${KEYCLOAK_ADMIN_LOCALE_PASSWORD}
+
+app:
+  jwtSecret: ${APP_JWT_SECRET}
+  jwtExpirationInMs: ${APP_JWT_EXPIRATION_IN_MS:900000}
+
+server:
+  port: ${SERVER_PORT:8094}
+
+feign:
+  client:
+    config:
+      default:
+        retryer:
+          period: ${FEIGN_CLIENT_CONFIG_DEFAULT_RETRYER_PERIOD:1000}
+          maxPeriod: ${FEIGN_CLIENT_CONFIG_DEFAULT_RETRYER_MAX_PERIOD:5000}
+          maxAttempts: ${FEIGN_CLIENT_CONFIG_DEFAULT_RETRYER_MAX_ATTEMPTS:3}
+
+

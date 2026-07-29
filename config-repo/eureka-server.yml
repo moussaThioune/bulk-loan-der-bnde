@@ -1,0 +1,15 @@
+eureka:
+  instance:
+    hostname: ${EUREKA_SERVER:eureka-server}
+    prefer-ip-address: true
+  client:
+    register-with-eureka: ${EUREKA_CLIENT_REGISTER_WITH_EUREKA:false}
+    fetch-registry: ${EUREKA_CLIENT_FETCH_REGISTRY:false}
+    service-url:
+      defaultZone: http://${EUREKA_SERVER:eureka-server}:8761/eureka/
+---
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"

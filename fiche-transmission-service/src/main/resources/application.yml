@@ -1,0 +1,81 @@
+spring:
+  application:
+    name: ${FICHE_TRANSMISSION_SERVICE_NAME:fiche-transmission-service}
+  config:
+    import: optional:configserver:${CONFIG_SERVER_URL:http://localhost:8888}
+  cloud:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://127.0.0.1
+          jwk-set-uri: http://127.0.0.1
+server:
+  port: ${SERVER_PORT:8095}
+---
+eureka:
+  instance:
+    hostname: ${EUREKA_SERVER:localhost}
+  client:
+    register-with-eureka: ${EUREKA_CLIENT_REGISTER_WITH_EUREKA:false}
+    fetch-registry: ${EUREKA_CLIENT_FETCH_REGISTRY:false}
+    service-url:
+      defaultZone: http://${EUREKA_SERVER:localhost}:8761/eureka
+
+---
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://${POSTGRES_DB_HOST:localhost}:${POSTGRES_DB_PORT:5432}/${FICHE_TRANSMISSION_SERVICE_DB:fiche_transmission_service}
+    username: ${POSTGRES_DB_USERNAME:appdev}
+    password: ${POSTGRES_DB_PASSWORD:appdev}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: POSTGRESQL
+    database-platform: ${SPRING_JPA_PROPERTIES_HIBERNATE_DATABASE_PLATFORM:org.hibernate.dialect.PostgreSQLDialect}
+
+---
+security:
+  crypto:
+    aesKeyBase64: "3q2+7w9vYpL1mZx8QkT4sHcJdE6rBnVaW0uF5gHy1Z8="
+
+partner:
+  url: ${PARTNER_URL:https://pg-api-dev.der.sn/api/bnde}
+---
+openkm:
+  base-url: ${OKM_BASE_URL:http://172.17.11.86:8585/OpenKM}
+  username: ${OKM_USERNANE:okmAdmin}
+  password: ${OKM_USERNANE:Admin@33!!$$$}
+  upload-path: ${OKM_UPLOAD_PATH:/okm:root/}
+  project-name: ${OKM_PROJECT_NAME:bulkloan}
+  download-uri: ${DOWNLOAD_URI:/frontend/Download}
+
+communication:
+  api:
+    url: ${COMMUNICATION_API_URL}
+  etab-code: ${COMMUNICATION_ETAB_CODE}
+  source: ${COMMUNICATION_SOURCE}
+  email:
+    from-address: ${COMMUNICATION_EMAIL_FROM_ADDRESS}
+    from-name: ${COMMUNICATION_EMAIL_FROM_NAME}
+  sms:
+    sender-id: ${COMMUNICATION_SMS_SENDER_ID}
+
+---
+spring:
+  batch:
+    job:
+      enabled: false
+
+---
+loan:
+  app-id: ${APP_ID:BULK_LOAN}
+
+---
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+    org.hibernate.orm.jdbc.bind: TRACE
+    org.springframework.orm.jpa: DEBUG
+    org.springframework.transaction: TRACE

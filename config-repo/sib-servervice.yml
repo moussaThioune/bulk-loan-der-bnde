@@ -1,0 +1,150 @@
+spring:
+  config:
+    import: optional:configserver:${CONFIG_SERVER_URL:http://localhost:8880}
+  main:
+    allow-bean-definition-overriding: ${SPRING_MAIN_ALLOW_BEAN_DEFINITION_OVERRIDING:true}
+eureka:
+  instance:
+    prefer-ip-address: true
+  server:
+    enable-self-preservation: false
+  client:
+    register-with-eureka: ${EUREKA_CLIENT_REGISTER_WITH_EUREKA:true}
+    fetch-registry: ${EUREKA_CLIENT_FETCH_REGISTRY:true}
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+
+  mvc:
+    log-request-details: ${SPRING_MVC_LOG_REQUEST_DETAILS:true}
+  batch:
+    jdbc:
+      initialize-schema: ${SPRING_BATCH_JDBC_INITIALIZE_SCHEMA:always}
+
+---
+spring:
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://${POSTGRES_DB_HOST:localhost}:${POSTGRES_DB_PORT:5432}/${FICHE_TRANSMISSION_SERVICE_DB:fiche_transmission_service}
+    username: ${POSTGRES_DB_USERNAME:appdev}
+    password: ${POSTGRES_DB_PASSWORD:appdev}
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: POSTGRESQL
+    database-platform: ${SPRING_JPA_PROPERTIES_HIBERNATE_DATABASE_PLATFORM:org.hibernate.dialect.PostgreSQLDialect}
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_ISSUER_URI}
+          jwk-set-uri: ${SPRING_SECURITY_OAUTH2_RESOURCESERVER_JWT_JWK_SET_URI}
+
+  output:
+    ansi:
+      enabled: ${SPRING_OUTPUT_ANSI_ENABLED:always}
+
+  cloud:
+    config:
+      uri: ${CONFIG_SERVER_URL:http://localhost:8888}
+
+server:
+  port: ${SERVER_PORT:8096}
+
+logging:
+  level:
+    root: ${SPRING_LOGGING_LEVEL_ROOT:INFO}
+    org.springframework.web: ${LOGGING_LEVEL_SPRING_WEB:DEBUG}
+    org.springframework.boot.autoconfigure.web: ${LOGGING_LEVEL_SPRING_BOOT_AUTOCONFIGURE_WEB:DEBUG}
+    org.hibernate.SQL: ${LOGGING_LEVEL_HIBERNATE_SQL:DEBUG}
+    org.hibernate.type.descriptor.sql: ${LOGGING_LEVEL_HIBERNATE_TYPE_DESCRIPTOR_SQL:TRACE}
+    org.keycloak: ${LOGGING_LEVEL_KEYCLOAK:DEBUG}
+
+openkm:
+  base-url: ${OPENKM_BASE_URL:http://51.89.135.226:8195/OpenKM}
+  username: ${OPENKM_USERNAME:okmAdmin}
+  password: ${OPENKM_PASSWORD:0penKm@}
+  upload-path: ${OPENKM_UPLOAD_PATH:/okm:root/}
+  project-name: ${OPENKM_PROJECT_NAME:bulkloan}
+partner:
+  url: ${PARTNER_URL/api/bnde}
+
+keycloak:
+  audit-url: ${KEYCLOAK_AUDIT_URL:http://localhost:8585/api/audit/create}
+  auth-url: ${KEYCLOAK_AUTH_URL:https://keycloak-prod.bnde.sn:8443/auth/realms/stt_pres_prod/protocol/openid-connect/token}
+  admin-role-url: ${KEYCLOAK_ADMIN_ROLE_URL:https://keycloak-prod.bnde.sn:8443/auth/admin/realms/master/roles}
+  client-id: ${KEYCLOAK_CLIENT_ID:stt_client}
+  client-secret: ${KEYCLOAK_CLIENT_SECRET:SsumG0SwgYYgE0rAqLRzLzHpsV39zXPu}
+  grant-type: ${KEYCLOAK_GRANT_TYPE:password}
+  ssl-required: ${KEYCLOAK_SSL_REQUIRED:none}
+
+  admin:
+    url: ${KEYCLOAK_ADMIN_URL:https://keycloak-prod.bnde.sn:8443/auth}
+    username: ${KEYCLOAK_ADMIN_USERNAME:admin}
+    password: ${KEYCLOAK_ADMIN_PASSWORD:k3yclo@k2025}
+    realm: ${KEYCLOAK_ADMIN_REALM:master}
+    client-id: ${KEYCLOAK_ADMIN_CLIENT_ID:admin-cli}
+    client-uuid: ${KEYCLOAK_ADMIN_CLIENT_UUID}
+    grant-type: ${KEYCLOAK_ADMIN_GRANT_TYPE}
+    client-secret: ${KEYCLOAK_ADMIN_CLIENT_SECRET}
+    client-credentials: ${KEYCLOAK_ADMIN_CLIENT_CREDENTIALS}
+    realm-certs: ${KEYCLOAK_ADMIN_REALM_CERTS}
+
+  admin-bnde:
+    auth-server-url: ${KEYCLOAK_ADMIN_BNDE_AUTH_SERVER_URL}
+    realm: ${KEYCLOAK_ADMIN_BNDE_REALM}
+    client-id: ${KEYCLOAK_ADMIN_BNDE_CLIENT_ID}
+    username: ${KEYCLOAK_ADMIN_BNDE_USERNAME}
+    password: ${KEYCLOAK_ADMIN_BNDE_PASSWORD}
+    client-secret: ${KEYCLOAK_ADMIN_BNDE_CLIENT_SECRET}
+    client-credentials: ${KEYCLOAK_ADMIN_BNDE_CLIENT_CREDENTIALS}
+
+  admin-locale:
+    auth-server-url: ${KEYCLOAK_ADMIN_LOCALE_AUTH_SERVER_URL}
+    realm: ${KEYCLOAK_ADMIN_LOCALE_REALM}
+    client-id: ${KEYCLOAK_ADMIN_LOCALE_CLIENT_ID}
+    username: ${KEYCLOAK_ADMIN_LOCALE_USERNAME}
+    password: ${KEYCLOAK_ADMIN_LOCALE_PASSWORD}
+
+security:
+  client-id: ${SECURITY_CLIENT_ID:sfd}
+  client-secret: ${SECURITY_CLIENT_SECRET}
+  token-issuer-uri: ${SECURITY_TOKEN_ISSUER_URI:http://217.182.61.12:8787/auth/realms/Suntelecoms}
+
+amp:
+  base-url: ${AMP_BASE_URL:http://srv-apimanager-gateway-dev.bnde.sn}
+  userCode: ${AMP_USER_CODE:STT}
+  token-validate:
+    url: ${AMP_TOKEN_VALIDATE_URL:http://gateway-service:8383/api/validate-token}
+  username: ${AMP_USERNAME:loansk}
+  password: ${AMP_PASSWORD:P@sser2025++}
+  bassic:
+    token: ${AMP_BASIC_TOKEN:Basic SGVqdTA1TU5WWnFpMzAwQjJzeWFCUkc5bVlBYTpoWE5QZWg0M1V2ZmFIQnRMMGZ4OHlqejBidFVh}
+  token:
+    url: ${AMP_TOKEN_URL:http://srv-apimanager-gateway-dev.bnde.sn/partners/stt-bulkloan/auth-proxy/token}
+  grant_type: ${AMP_GRANT_TYPE:password}
+  client_id: ${AMP_CLIENT_ID:mule-client}
+  client_secret: ${AMP_CLIENT_SECRET:2ab47a51-a23c-486e-b788-4ae4d1e86fc2}
+  url: ${AMP_URL:http://srv-apimanager-gateway-dev.bnde.sn/partners/stt-bulkloan}
+  loan:
+    uri: ${AMP_LOAN_URI:/amplitude/loan/amortizable-loan/creation}
+  customerDetail:
+    uri: ${AMP_CUSTOMER_DETAIL_URI:/amplitude/customer/detail}
+  account:
+    detail:
+      uri: ${AMP_ACCOUNT_DETAIL_URI:/amplitude/account/detail}
+  createAccountUri: ${AMP_CREATE_ACCOUNT_URI:/amplitude/account/creation}
+  createTransfertUri: ${AMP_CREATE_TRANSFERT_URI:/amplitude/transfer/financing}
+  comptes:
+    details:
+      uri: ${AMP_COMPTES_DETAILS_URI:/bnde-customer/v1/getAllCustomerDetails}
+  listes:
+    comptes:
+      uri: ${AMP_LISTES_COMPTES_URI:/account/list}
+  representantUri: ${AMP_REPRESENTANT_URI:/customer/leaders/list}
+  thirdPartyRepresentantUri: ${AMP_THIRD_PARTY_REPRESENTANT_URI:/customer/getThirdPartyDetail}
+
+
+
+
+

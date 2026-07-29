@@ -1,0 +1,96 @@
+pipeline {
+    agent any
+
+    environment {
+        MINIKUBE_HOME = "/opt/minikube-shared"
+        KUBECONFIG = "/opt/minikube-shared/.kube/config"
+        MOD_NAME        = 'eureka-server'
+        IMAGE_TAG       = "latest"
+        K8S_DIR         = "k8s/${MOD_NAME}"
+        K8S_CONFIG_MAP  = "k8s/configMaps/config-env.yaml"
+    }
+
+    stages {
+
+        stage('Afficher versions') {
+          steps {
+            sh '''
+              export HOME=$(getent passwd jenkins | cut -d: -f6)
+              echo "Docker : $(docker --version)"
+              echo "Minikube : $(minikube version)"
+              echo "Kubectl : $(kubectl version --client=true --short)"
+            '''
+          }
+        }
+
+        stage('Clone sources') {
+            steps {
+                git branch: 'develop', credentialsId: 'deployeur', url: 'https://gitlab.com/learning9634829/bulk-load'
+            }
+        }
+
+        stage('Préparer Minikube') {
+            steps {
+               sh '''
+                  if ! minikube status | grep -q "host: Running"; then
+                    echo "🟡 Minikube non lancé. Tentative de démarrage..."
+                    minikube start --driver=docker
+                  fi
+
+                  echo "🔁 Configuration Docker Minikube"
+                  eval $(minikube docker-env)
+                  eval $(minikube -p minikube docker-env)
+
+                  # Test docker
+                  docker ps > /dev/null
+                '''
+            }
+        }
+
+        stage('Build Docker Image') {
+            
+            steps {
+                sh '''
+                    echo "📂 Répertoire courant :"
+                    pwd
+                    
+                    echo "TAG: " 
+                    echo ${IMAGE_TAG}
+                    
+                    eval $(minikube docker-env)
+                    eval $(minikube -p minikube docker-env)
+                    echo "🔨 Build de l'image Docker..."
+                    cd ${MOD_NAME}
+                    docker build -t ${MOD_NAME}:${IMAGE_TAG} \
+                        -f Dockerfile .
+                '''
+            }
+        }
+
+        stage('Deploy to Minikube') {
+            steps {
+                sh '''
+                    echo "📦 Déploiement dans Minikube..."
+                    
+                    kubectl apply -f ${K8S_CONFIG_MAP} || true
+                    
+                    # Remplacer le TAG dynamiquement
+                    #sed 's/{{TAG}}/${IMAGE_TAG}/g' ${K8S_DIR}/deployment.yaml | kubectl apply -f -
+                    
+                    kubectl apply -f ${K8S_DIR}/deployment.yaml || true
+                    kubectl apply -f ${K8S_DIR}/service.yaml || true
+                '''
+            }
+        }
+    }
+
+    post {
+        success {
+            echo "✅ ${MOD_NAME} déployé avec succès (tag ${IMAGE_TAG})"
+            sh "kubectl get pods -l app=${MOD_NAME}"
+        }
+        failure {
+            echo "❌ Échec du déploiement de ${MOD_NAME}"
+        }
+    }
+}

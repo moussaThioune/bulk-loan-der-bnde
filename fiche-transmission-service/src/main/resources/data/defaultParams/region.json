@@ -1,0 +1,107 @@
+[
+  {
+    "code": "5ffcbf95d39dbb6f55487e8a",
+    "name": "KOLDA",
+    "country": "SN"
+  },
+  {
+    "code": "5ffcbf23d39dbb3596487e84",
+    "name": "SEDHIOU",
+    "country": "SN"
+  },
+  {
+    "code": "5ffcbf35d39dbb9ead487e85",
+    "name": "THIES",
+    "country": "SN"
+  },
+  {
+    "code": "5ffcbee5d39dbb2e79487e81",
+    "name": "LOUGA",
+    "country": "SN"
+  },
+  {
+    "code": "5ffcbf7dd39dbb6b7a487e89",
+    "name": "KAOLACK",
+    "country": "SN"
+  },
+  {
+    "code": "5ffcbfc1d39dbb869e487e8c",
+    "name": "DIOURBEL",
+    "country": "SN"
+  },
+  {
+    "code": "5ffcbf5cd39dbb812c487e87",
+    "name": "ZIGUINCHOR",
+    "country": "SN"
+  },
+  {
+    "code": "5ffcbf48d39dbb4f03487e86",
+    "name": "KAFFRINE",
+    "country": "SN"
+  },
+  {
+    "code": "5ffcbf0dd39dbb1047487e83",
+    "name": "TAMBACOUNDA",
+    "country": "SN"
+  },
+  {
+    "code": "5ffcbefcd39dbb26f8487e82",
+    "name": "SAINT-LOUIS",
+    "country": "SN"
+  },
+  {
+    "code": "5ffcbf6dd39dbb207a487e88",
+    "name": "KEDOUGOU",
+    "country": "SN"
+  },
+  {
+    "code": "5ffcbeb1d39dbbdfd9487e7e",
+    "name": "DAKAR",
+    "country": "SN"
+  },
+  {
+    "code": "5ffcbed3d39dbbb9c8487e80",
+    "name": "MATAM",
+    "country": "SN"
+  },
+  {
+    "code": "5ffcbfabd39dbb7f7f487e8b",
+    "name": "FATICK",
+    "country": "SN"
+  },
+  {
+    "code": "68349323b02c8e3f9ff8851b",
+    "name": "Greater Banjul",
+    "country": "GM"
+  },
+  {
+    "code": "68349323b02c8e3f9ff887b8",
+    "name": "West Coast",
+    "country": "GM"
+  },
+  {
+    "code": "68349323b02c8e3f9ff88a54",
+    "name": "Lower River",
+    "country": "GM"
+  },
+  {
+    "code": "68349324b02c8e3f9ff88cf0",
+    "name": "North Bank",
+    "country": "GM"
+  },
+  {
+    "code": "68349324b02c8e3f9ff88f8c",
+    "name": "Central River",
+    "country": "GM"
+  },
+  {
+    "code": "68349324b02c8e3f9ff89228",
+    "name": "Upper River",
+    "country": "GM"
+  },
+  {
+    "code": "68349324b02c8e3f9ff894c4",
+    "name": "Kanifing",
+    "country": "GM"
+  }
+]

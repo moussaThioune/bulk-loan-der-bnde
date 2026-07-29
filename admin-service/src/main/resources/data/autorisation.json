@@ -1,0 +1,18 @@
+[
+  {
+    "role": "ROLE_ADMIN",
+    "privillege": [
+      "apps.administration",
+      "apps.administration.roles",
+      "apps.administration.roles.create",
+      "apps.administration.roles.update",
+      "apps.administration.roles.delete",
+      "apps.administration.roles.view",
+      "apps.administration.privilleges",
+      "apps.administration.privilleges.create",
+      "apps.administration.privilleges.update",
+      "apps.administration.privilleges.delete",
+      "apps.administration.privilleges.view"
+    ]
+  }
+]

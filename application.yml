@@ -1,0 +1,98 @@
+#spring:
+#  application:
+#    name: admin-service
+#    discovery:
+#      enabled: true
+#  cloud:
+#  security:
+#    oauth2:
+#      resourceserver:
+#        jwt:
+#          issuer-uri: https://keycloak-prod.bnde.sn:8443/auth/realms/master
+#          jwk-set-uri: https://keycloak-prod.bnde.sn:8443/auth/realms/master/protocol/openid-connect/certs
+#  main:
+#    allow-bean-definition-overriding: true
+#  logging:
+#    level:
+#      root: INFO
+#  output:
+#    ansi:
+#      enabled: always
+#  datasource:
+#    url: jdbc:mysql://localhost:8889/bulk_loan_db?useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC
+#    username: root
+#    password: root
+#  jpa:
+#    hibernate:
+#      ddl-auto: update
+#    properties:
+#      hibernate:
+#        connection:
+#          useUnicode: true
+#          characterEncoding: UTF-8
+#          charSet: UTF-8
+#        dialect: org.hibernate.dialect.MySQL8Dialect
+#
+#debug: true
+#trace: true
+#admin:
+#  device-token:
+#    url: http://172.17.11.140:30012/api/device-token/{username}
+#
+#  send-to-token:
+#    url: http://172.17.11.140:30012/api/send-to-token
+#
+#keycloak:
+#  keycloak_users: https://keycloak-prod.bnde.sn:8443/auth/admin/realms/master/roles/
+#  intropection_url: https://keycloak-prod.bnde.sn:8443/auth/realms/master/protocol/openid-connect/token/introspect
+#  audit:
+#    url: http://localhost:8585/api/audit/create
+#  auth: https://keycloak-prod.bnde.sn:8443/auth/realms/master/protocol/openid-connect/token
+#  adminRoleUrl: https://keycloak-prod.bnde.sn:8443/auth/admin/realms/master/roles
+#  client-id: stt_client
+#  client-secret: 7ouNIqa0RlvdU6xRMUmCgbVR2hxEa3MC
+#  grant-type: password
+#  ssl-required: none
+#  admin:
+#    url: https://keycloak-prod.bnde.sn:8443/auth
+#    username: admin
+#    password: k3yclo@k2025
+#    realm: master
+#    client-id: admin-cli
+#    client-uuid: 8b0d0c9c-94a7-44fd-a994-dcf5b6be6075
+#    grant_type: password
+#    client-secret: 7ouNIqa0RlvdU6xRMUmCgbVR2hxEa3MC
+#    client-credentials: client_credentials
+#    realm-certs: https://keycloak-prod.bnde.sn:8443/auth/realms/master/protocol/openid-connect/certs
+#    bnde:
+#      auth-server-url: https://keycloak-prod.bnde.sn:8443/auth
+#      realm: master
+#      client-id: stt_client
+#      username: keycloak
+#      password: k3yclo@k2025
+#      client-secret: 7ouNIqa0RlvdU6xRMUmCgbVR2hxEa3MC
+#      client-credentials: client_credentials
+#    locale:
+#      auth-server-url:  https://keycloak-prod.bnde.sn:8443/auth
+#      realm: master
+#      client-id: stt_client
+#      username: keycloak
+#      password: k3yclo@k2025
+#
+#---
+#app:
+#  jwtSecret: "9a2f8c4e6b0d71f3e8b925a45747f894a3d6bc70fa8d5e21a15a6d8c3b9a0e7c"
+#  jwtExpirationInMs: 900000
+#
+#server:
+#  port: 8095
+#
+#
+#feign:
+#  client:
+#    config:
+#      default:
+#        retryer:
+#          period: 1000
+#          maxPeriod: 5000
+#          maxAttempts: 3

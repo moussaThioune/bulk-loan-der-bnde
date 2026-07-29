@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fiche-transmission-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: fiche-transmission-service
+  template:
+    metadata:
+      labels:
+        app: fiche-transmission-service
+    spec:
+      containers:
+        - name: fiche-transmission-service
+          image: fiche-transmission-service:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8095
+          envFrom:
+            - configMapRef:
+                name: config-env

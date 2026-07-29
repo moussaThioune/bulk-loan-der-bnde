@@ -1,0 +1,237 @@
+[
+  {
+    "code": "5ffcc328d39dbb16f4487ea2",
+    "name": "MEDINA YORO FOULAH",
+    "region": "5ffcbf95d39dbb6f55487e8a"
+  },
+  {
+    "code": "5ffcc328d39dbb4c8a487eb7",
+    "name": "TIVAOUANE",
+    "region": "5ffcbf35d39dbb9ead487e85"
+  },
+  {
+    "code": "5ffcc328d39dbb6127487ea8",
+    "name": "MATAM",
+    "region": "5ffcbed3d39dbbb9c8487e80"
+  },
+  {
+    "code": "5ffcc328d39dbb89c0487eb4",
+    "name": "MBOUR",
+    "region": "5ffcbf35d39dbb9ead487e85"
+  },
+  {
+    "code": "5ffcc328d39dbbbd84487eb3",
+    "name": "TAMBACOUNDA",
+    "region": "5ffcbf0dd39dbb1047487e83"
+  },
+  {
+    "code": "5ffcc328d39dbba501487ea3",
+    "name": "VELINGARA",
+    "region": "5ffcbf95d39dbb6f55487e8a"
+  },
+  {
+    "code": "5ffcc328d39dbba59d487e98",
+    "name": "KAFFRINE",
+    "region": "5ffcbf48d39dbb4f03487e86"
+  },
+  {
+    "code": "5ffcc328d39dbb69be487e9c",
+    "name": "KAOLACK",
+    "region": "5ffcbf7dd39dbb6b7a487e89"
+  },
+  {
+    "code": "5ffcc328d39dbb24e8487e9b",
+    "name": "GUINGUINEO",
+    "region": "5ffcbf7dd39dbb6b7a487e89"
+  },
+  {
+    "code": "5ffcc328d39dbb5ce3487ea7",
+    "name": "KANEL",
+    "region": "5ffcbed3d39dbbb9c8487e80"
+  },
+  {
+    "code": "5ffcc328d39dbb6190487ea5",
+    "name": "LINGUERE",
+    "region": "5ffcbee5d39dbb2e79487e81"
+  },
+  {
+    "code": "5ffcc328d39dbb428f487ead",
+    "name": "BOUNKILING",
+    "region": "5ffcbf23d39dbb3596487e84"
+  },
+  {
+    "code": "5ffcc328d39dbbf5d6487e8e",
+    "name": "RUFISQUE",
+    "region": "5ffcbeb1d39dbbdfd9487e7e"
+  },
+  {
+    "code": "5ffcc328d39dbb957d487e91",
+    "name": "GUEDIAWAYE",
+    "region": "5ffcbeb1d39dbbdfd9487e7e"
+  },
+  {
+    "code": "5ffcc328d39dbb0fd3487e90",
+    "name": "DIOURBEL",
+    "region": "5ffcbfc1d39dbb869e487e8c"
+  },
+  {
+    "code": "5ffcc328d39dbb8770487e92",
+    "name": "PIKINE",
+    "region": "5ffcbeb1d39dbbdfd9487e7e"
+  },
+  {
+    "code": "5ffcc328d39dbb83f4487eb5",
+    "name": "THIES",
+    "region": "5ffcbf35d39dbb9ead487e85"
+  },
+  {
+    "code": "5ffcc328d39dbb12b8487eb2",
+    "name": "KOUMPENTOUM",
+    "region": "5ffcbf0dd39dbb1047487e83"
+  },
+  {
+    "code": "5ffcc328d39dbb9743487e99",
+    "name": "KOUNGHEUL",
+    "region": "5ffcbf48d39dbb4f03487e86"
+  },
+  {
+    "code": "5ffcc328d39dbb7ed2487eab",
+    "name": "PODOR",
+    "region": "5ffcbefcd39dbb26f8487e82"
+  },
+  {
+    "code": "5ffcc328d39dbb0780487e9f",
+    "name": "SALEMATA",
+    "region": "5ffcbf6dd39dbb207a487e88"
+  },
+  {
+    "code": "5ffcc328d39dbbd86b487ea0",
+    "name": "SARAYA",
+    "region": "5ffcbf6dd39dbb207a487e88"
+  },
+  {
+    "code": "5ffcc328d39dbb4f5f487e8f",
+    "name": "BAMBEY",
+    "region": "5ffcbfc1d39dbb869e487e8c"
+  },
+  {
+    "code": "5ffcc328d39dbb700c487e97",
+    "name": "BIRKILANE",
+    "region": "5ffcbf48d39dbb4f03487e86"
+  },
+  {
+    "code": "5ffcc328d39dbb6d08487e95",
+    "name": "FOUNDIOUGNE",
+    "region": "5ffcbfabd39dbb7f7f487e8b"
+  },
+  {
+    "code": "5ffcc328d39dbb17df487ea6",
+    "name": "LOUGA",
+    "region": "5ffcbee5d39dbb2e79487e81"
+  },
+  {
+    "code": "5ffcc328d39dbb2959487e94",
+    "name": "FATICK",
+    "region": "5ffcbfabd39dbb7f7f487e8b"
+  },
+  {
+    "code": "5ffcc328d39dbb3285487e9d",
+    "name": "NIORO DU RIP",
+    "region": "5ffcbf7dd39dbb6b7a487e89"
+  },
+  {
+    "code": "62bed97481285b0013b5a39a",
+    "name": "KEUR MASSAR",
+    "region": "5ffcbeb1d39dbbdfd9487e7e"
+  },
+  {
+    "code": "5ffcc328d39dbb0e34487e8d",
+    "name": "DAKAR",
+    "region": "5ffcbeb1d39dbbdfd9487e7e"
+  },
+  {
+    "code": "5ffcc328d39dbb4051487e9a",
+    "name": "MALEM HODAR",
+    "region": "5ffcbf48d39dbb4f03487e86"
+  },
+  {
+    "code": "5ffcc328d39dbb1ec8487eaa",
+    "name": "DAGANA",
+    "region": "5ffcbefcd39dbb26f8487e82"
+  },
+  {
+    "code": "5ffcc328d39dbb93be487ea9",
+    "name": "RANEROU",
+    "region": "5ffcbed3d39dbbb9c8487e80"
+  },
+  {
+    "code": "5ffcc328d39dbb310b487e96",
+    "name": "GOSSAS",
+    "region": "5ffcbfabd39dbb7f7f487e8b"
+  },
+  {
+    "code": "5ffcc328d39dbb1635487e9e",
+    "name": "KEDOUGOU",
+    "region": "5ffcbf6dd39dbb207a487e88"
+  },
+  {
+    "code": "5ffcc328d39dbb48c8487eb1",
+    "name": "GOUDIRY",
+    "region": "5ffcbf0dd39dbb1047487e83"
+  },
+  {
+    "code": "5ffcc328d39dbb5c9a487eb0",
+    "name": "BAKEL",
+    "region": "5ffcbf0dd39dbb1047487e83"
+  },
+  {
+    "code": "5ffcc328d39dbb5ea8487eb9",
+    "name": "OUSSOUYE",
+    "region": "5ffcbf5cd39dbb812c487e87"
+  },
+  {
+    "code": "5ffcc328d39dbb0069487eba",
+    "name": "ZIGUINCHOR",
+    "region": "5ffcbf5cd39dbb812c487e87"
+  },
+  {
+    "code": "5ffcc328d39dbba84c487eaf",
+    "name": "SEDHIOU",
+    "region": "5ffcbf23d39dbb3596487e84"
+  },
+  {
+    "code": "5ffcc328d39dbb0c42487ea4",
+    "name": "KEBEMER",
+    "region": "5ffcbee5d39dbb2e79487e81"
+  },
+  {
+    "code": "5ffcc328d39dbb4976487eac",
+    "name": "SAINT-LOUIS",
+    "region": "5ffcbefcd39dbb26f8487e82"
+  },
+  {
+    "code": "5ffcc328d39dbbaa54487e93",
+    "name": "MBACKE",
+    "region": "5ffcbfc1d39dbb869e487e8c"
+  },
+  {
+    "code": "5ffcc328d39dbb4a6e487eb8",
+    "name": "BIGNONA",
+    "region": "5ffcbf5cd39dbb812c487e87"
+  },
+  {
+    "code": "5ffcc328d39dbb0fe2487ea1",
+    "name": "KOLDA",
+    "region": "5ffcbf95d39dbb6f55487e8a"
+  },
+  {
+    "code": "5ffcc328d39dbbb6ef487eae",
+    "name": "GOUDOMP",
+    "region": "5ffcbf23d39dbb3596487e84"
+  },
+  {
+    "code": "6835754db02c8e3f9ff9da2f",
+    "name": "Banjul",
+    "region": "68349323b02c8e3f9ff8851b"
+  }
+]

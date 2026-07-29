@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: bulk-service
+spec:
+  selector:
+    app: bulk-service
+  ports:
+    - protocol: TCP
+      port: 8995
+      targetPort: 8995
+  type: ClusterIP

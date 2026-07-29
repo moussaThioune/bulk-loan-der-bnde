@@ -1,0 +1,321 @@
+[
+  {
+    "id": "apps.dashboard",
+    "code": "apps.dashboard",
+    "title": "DASHBOARD",
+    "type": "basic",
+    "icon": "mat_outline:dashboard",
+    "link": "/tableau-bord",
+    "niveau": 1,
+    "ordre": 1,
+    "menu": true
+  },
+  {
+    "id": "apps.alias",
+    "code": "apps.alias",
+    "title": "ALIAS",
+    "type": "aside",
+    "icon": "mat_outline:person",
+    "niveau": 1,
+    "ordre": 2,
+    "menu": true,
+    "children": [
+      {
+        "id": "apps.alias.list",
+        "code": "apps.alias.list",
+        "title": "Liste Alias",
+        "type": "basic",
+        "icon": "mat_outline:person",
+        "link": "/admin/gestion-alias/all",
+        "niveau": 2,
+        "ordre": 1,
+        "menu": true,
+        "children": [
+          { "id": "apps.alias.list.create", "code": "apps.alias.list.create", "title": "Create", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 1, "menu": false},
+          { "id": "apps.alias.list.qrCode", "code": "apps.alias.list.qrCode", "title": "qrCode", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 2, "menu": false },
+          { "id": "apps.alias.list.delete", "code": "apps.alias.list.delete", "title": "Delete", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 3, "menu": false },
+          { "id": "apps.alias.list.update", "code": "apps.alias.list.update", "title": "Update", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 4, "menu": false },
+          { "id": "apps.alias.list.view", "code": "apps.alias.list.view", "title": "View", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 5, "menu": false },
+          { "id": "apps.alias.list.export", "code": "apps.alias.list.export", "title": "Export", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 6, "menu": false }
+        ]
+      },
+      {
+        "id": "apps.alias.pending",
+        "code": "apps.alias.pending",
+        "title": "Alias en Cours de Traitement",
+        "type": "basic",
+        "icon": "mat_outline:person",
+        "link": "/admin/gestion-alias/pending",
+        "niveau": 2,
+        "ordre": 2,
+        "menu": true,
+        "children": [
+          { "id": "apps.alias.list.validate", "code": "apps.alias.list.validate", "title": "Validate", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 1, "menu": false },
+          { "id": "apps.alias.list.reject", "code": "apps.alias.list.reject", "title": "Reject", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 2, "menu": false }
+        ]
+      },
+      {
+        "id": "apps.revendication-emis",
+        "code": "apps.revendication-emis",
+        "title": "Revendication Emis",
+        "type": "basic",
+        "icon": "mat_outline:how_to_reg",
+        "link": "/admin/revendication-emis",
+        "niveau": 2,
+        "ordre": 3,
+        "menu": true,
+        "children": [
+          { "id": "apps.revendication-emis.view",  "code": "apps.revendication-emis.view", "title": "View", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 1, "menu": false },
+          { "id": "apps.revendication-emis.export", "code": "apps.revendication-emis.export", "title": "Export", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 2, "menu": false }
+        ]
+      },
+      {
+        "id": "apps.revendication-recu",
+        "code": "apps.revendication-recu",
+        "title": "Revendication Reçu",
+        "type": "basic",
+        "icon": "mat_outline:how_to_reg",
+        "link": "/admin/revendication-recu",
+        "niveau": 2,
+        "ordre": 4,
+        "menu": true,
+        "children": [
+          { "id": "apps.revendication-recu.view", "code": "apps.revendication-recu.view", "title": "View", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 1, "menu": false },
+          { "id": "apps.revendication-recu.export", "code": "apps.revendication-recu.export", "title": "Export", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 2, "menu": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apps.transactions",
+    "code": "apps.transactions",
+    "title": "TRANSACTIONS",
+    "type": "aside",
+    "icon": "mat_outline:format_list_bulleted",
+    "niveau": 1,
+    "ordre": 2,
+    "menu": true,
+    "children": [
+      {
+        "id": "apps.transactions.transfert",
+        "code": "apps.transactions.transfert",
+        "title": "Transferts",
+        "type": "basic",
+        "icon": "mat_outline:person",
+        "link": "/admin/repports",
+        "niveau": 2,
+        "ordre": 1,
+        "menu": true,
+        "children": [
+          { "id": "apps.transactions.transfert.view", "code": "apps.transactions.transfert.view", "title": "View", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 1, "menu": false }
+        ]
+      },
+      {
+        "id": "apps.transactions.paiement",
+        "code": "apps.transactions.paiement",
+        "title": "Paiements",
+        "type": "aside",
+        "icon": "mat_outline:engineering",
+        "niveau": 2,
+        "ordre": 2,
+        "menu": true,
+        "children": [
+          { "id": "apps.transactions.paiement.view", "code": "apps.transactions.paiement.view", "title": "View", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 1, "menu": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apps.comptes",
+    "code": "apps.comptes",
+    "title": "COMPTES MOBILES",
+    "type": "aside",
+    "icon": "mat_outline:smartphone",
+    "niveau": 1,
+    "ordre": 3,
+    "menu": true,
+    "children": [
+      {
+        "id": "apps.comptes.mobiles",
+        "code": "apps.comptes.mobiles",
+        "title": "Liste des clients mobiles",
+        "type": "basic",
+        "icon": "mat_outline:person",
+        "link": "/admin/comptes-mobiles/all",
+        "niveau": 2,
+        "ordre": 1,
+        "menu": true,
+        "children": [
+          { "id": "apps.comptes.mobiles.create", "code": "apps.comptes.mobiles.create", "title": "Create", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 1, "menu": false },
+          { "id": "apps.comptes.mobiles.update", "code": "apps.comptes.mobiles.update", "title": "Update", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 2, "menu": false },
+          { "id": "apps.comptes.mobiles.delete", "code": "apps.comptes.mobiles.delete", "title": "Delete", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 3, "menu": false },
+          { "id": "apps.comptes.mobiles.view", "code": "apps.comptes.mobiles.view", "title": "View", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 4, "menu": false },
+          { "id": "apps.comptes.mobiles.extract", "code": "apps.comptes.mobiles.extract", "title": "Extract", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 5, "menu": false }
+        ]
+      },
+      {
+        "id": "apps.comptes.mobiles",
+        "code": "apps.comptes.mobiles",
+        "title": "Liste des clients mobiles en cours",
+        "type": "basic",
+        "icon": "mat_outline:person",
+        "link": "/admin/comptes-mobiles/pending",
+        "niveau": 2,
+        "ordre": 2,
+        "menu": true,
+        "children": [
+          { "id": "apps.comptes.mobiles.validate", "code": "apps.comptes.mobiles.validate", "title": "Validate", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 1, "menu": false },
+          { "id": "apps.comptes.mobiles.reject", "code": "apps.comptes.mobiles.reject", "title": "Reject", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 2, "menu": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apps.commercants",
+    "code": "apps.commercants",
+    "title": "COMMERCANTS",
+    "type": "aside",
+    "icon": "mat_outline:storefront",
+    "niveau": 1,
+    "ordre": 4,
+    "menu": true,
+    "children": [
+      {
+        "id": "apps.commercants.commercants",
+        "code": "apps.commercants.commercants",
+        "title": "Liste des commerçants",
+        "type": "basic",
+        "icon": "mat_outline:person",
+        "link": "/admin/commercants/all",
+        "niveau": 2,
+        "ordre": 1,
+        "menu": true,
+        "children": [
+          { "id": "apps.commercants.commercants.create", "code": "apps.commercants.commercants.create", "title": "Create", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 1, "menu": false },
+          { "id": "apps.commercants.commercants.update", "code": "apps.commercants.commercants.update", "title": "Update", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 2, "menu": false },
+          { "id": "apps.commercants.commercants.delete", "code": "apps.commercants.commercants.delete", "title": "Delete", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 3, "menu": false },
+          { "id": "apps.commercants.commercants.view", "code": "apps.commercants.commercants.view", "title": "View", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 4, "menu": false },
+          { "id": "apps.commercants.commercants.export", "code": "apps.commercants.commercants.export", "title": "Export", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 5, "menu": false },
+          { "id": "apps.commercants.commercants.qrCode", "code": "apps.commercants.commercants.qrCode", "title": "QrCode", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 6, "menu": false }
+        ]
+      },
+      {
+        "id": "apps.commercants.commercants",
+        "code": "apps.commercants.commercants",
+        "title": "Liste des commerçants en cours",
+        "type": "basic",
+        "icon": "mat_outline:person",
+        "link": "/admin/commercants/pending",
+        "niveau": 2,
+        "ordre": 2,
+        "menu": true,
+        "children": [
+          { "id": "apps.commercants.commercants.validate", "code": "apps.commercants.commercants.validate", "title": "Validate", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 1, "menu": false },
+          { "id": "apps.commercants.commercants.reject", "code": "apps.commercants.commercants.reject", "title": "Reject", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 2, "menu": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apps.compensation",
+    "code": "apps.compensation",
+    "title": "COMPENSATION",
+    "type": "aside",
+    "icon": "mat_outline:compare_arrows",
+    "niveau": 1,
+    "ordre": 5,
+    "menu": true,
+    "children": [
+      {
+        "id": "apps.compensation.compensation",
+        "code": "apps.compensation.compensation",
+        "title": "Compensation",
+        "type": "basic",
+        "icon": "mat_outline:person",
+        "link": "/admin/compensations",
+        "niveau": 2,
+        "ordre": 1,
+        "menu": true,
+        "children": [
+          { "id": "apps.compensation.compensation", "code": "apps.compensation.compensation.view", "title": "View", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 1, "menu": false },
+          { "id": "apps.compensation.compensation", "code": "apps.compensation.compensation.export", "title": "Export", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 2, "menu": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apps.administration",
+    "code": "apps.administration",
+    "title": "ADMINISTRATION",
+    "type": "aside",
+    "icon": "mat_outline:engineering",
+    "niveau": 1,
+    "ordre": 6,
+    "menu": true,
+    "children": [
+      {
+        "id": "apps.administration.roles",
+        "code": "apps.administration.roles",
+        "title": "Liste des roles",
+        "type": "basic",
+        "icon": "mat_outline:person",
+        "link": "/admin/utilisateurs/liste-roles",
+        "niveau": 2,
+        "ordre": 1,
+        "menu": true,
+        "children": [
+          { "id": "apps.administration.roles.create", "code": "apps.administration.roles.create", "title": "Create", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 1, "menu": false },
+          { "id": "apps.administration.roles.update", "code": "apps.administration.roles.update", "title": "Update", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 2, "menu": false },
+          { "id": "apps.administration.roles.delete", "code": "apps.administration.roles.delete", "title": "Delete", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 3, "menu": false },
+          { "id": "apps.administration.roles.view", "code": "apps.administration.roles.view", "title": "View", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 4, "menu": false }
+        ]
+      },
+      {
+        "id": "apps.administration.privilleges",
+        "code": "apps.administration.privilleges",
+        "title": "Liste des privillèges",
+        "type": "basic",
+        "icon": "mat_outline:person",
+        "link": "/admin/utilisateurs/liste-privilleges",
+        "niveau": 2,
+        "ordre": 2,
+        "menu": true,
+        "children": [
+          { "id": "apps.administration.privilleges.create",  "code": "apps.administration.privilleges.create", "title": "Create", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 2, "menu": false },
+          { "id": "apps.administration.privilleges.update",  "code": "apps.administration.privilleges.update", "title": "Update", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 3, "menu": false },
+          { "id": "apps.administration.privilleges.delete",  "code": "apps.administration.privilleges.delete", "title": "Delete", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 4, "menu": false },
+          { "id": "apps.administration.privilleges.view",  "code": "apps.administration.privilleges.view", "title": "View", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 5, "menu": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apps.configuration",
+    "code": "apps.configuration",
+    "title": "CONFIGURATION",
+    "type": "aside",
+    "icon": "mat_outline:build_circle",
+    "niveau": 1,
+    "ordre": 7,
+    "menu": true,
+    "children": [
+      {
+        "id": "apps.configuration.baremes",
+        "code": "apps.configuration.baremes",
+        "title": "Barème",
+        "type": "basic",
+        "icon": "mat_outline:settings",
+        "link": "/admin/configurations/liste-baremes",
+        "niveau": 2,
+        "ordre": 1,
+        "menu": true,
+        "children": [
+          { "id": "apps.configuration.baremes.create",  "id": "apps.configuration.baremes.create", "title": "Create", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 1, "menu": false },
+          { "id": "apps.configuration.baremes.update",  "id": "apps.configuration.baremes.update", "title": "Update", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 2, "menu": false },
+          { "id": "apps.configuration.baremes.delete",  "id": "apps.configuration.baremes.delete", "title": "Delete", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 3, "menu": false },
+          { "id": "apps.configuration.baremes.view",  "id": "apps.configuration.baremes.view", "title": "View", "type": "basic", "icon": "mat_outline:person", "link": "", "niveau": 3, "ordre": 4, "menu": false }
+        ]
+      }
+    ]
+  }
+]

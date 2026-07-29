@@ -1,0 +1,50 @@
+pipeline {
+    agent any
+
+    environment {
+        MOD_NAME        = 'fiche-transmission-service'
+        IMAGE_TAG       = "${env.BUILD_NUMBER}"
+        K8S_DIR         = "k8s/${MOD_NAME}"
+        K8S_CONFIG_MAP  = "k8s/configMaps/config-env.yaml"
+    }
+
+    stages {
+
+        stage('Checkout') {
+            steps { checkout scm }
+        }
+
+        stage('Build Docker Image') {
+            steps {
+                script {
+                    sh 'eval $(minikube docker-env)'
+
+                    sh """
+                        docker build -t ${MOD_NAME}:${IMAGE_TAG} \
+                            -f ${MOD_NAME}/Dockerfile .
+                    """
+                }
+            }
+        }
+
+        stage('Deploy to Minikube') {
+            steps {
+                script {
+                    // Injection dynamique du TAG dans le manifeste
+                    sh """
+                        sed 's/{{TAG}}/${IMAGE_TAG}/g' ${K8S_DIR}/deployment.yaml | kubectl apply -f -
+                    """
+                    sh "kubectl apply -f ${K8S_DIR}/service.yaml || true"
+                    sh "kubectl apply -f ${K8S_CONFIG_MAP} || true"
+                }
+            }
+        }
+    }
+
+    post {
+        success {
+            echo "✅ ${MOD_NAME} déployé avec succès (tag ${IMAGE_TAG})"
+            sh "kubectl get pods -l app=${MOD_NAME}"
+        }
+    }
+}
